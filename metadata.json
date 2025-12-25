@@ -1,0 +1,7 @@
+{
+  "name": "AI灵感可视化词典",
+  "description": "一个结合Gemini多模态能力的智能视觉词典，支持AI配图、联想记忆逻辑链、趣味故事生成以及沉浸式角色扮演口语对话。",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
